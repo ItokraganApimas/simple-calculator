@@ -1,0 +1,32 @@
+body{
+    width: 80%;
+    margin: 0 auto;
+}
+
+img{
+    width: 100%;
+}
+
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p{
+    display: inline-block;
+}
+.container{
+    display: flex;
+}
+.item{
+    margin: 3px;
+    gap:3px;
+    border: 1px solid;
+    font-size: 2vh;
+    height: 100px;
+    width: 20%;
+    line-height: 100px;
+    text-align: center;
+    padding: 3px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
